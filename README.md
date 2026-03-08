@@ -177,7 +177,7 @@ python src/pavement_design.py  # Compute ADT/ESAL, design pavement layers
 **Orji Ifeanyi Joseph** · **Osita Emmanuel Onwuka**
 
 Department of Civil Engineering, University of Nigeria, Nsukka
-Supervisor: Engr. G. O. Oyesanya · March 2025
+Supervisor: Engr. Dr. G. O. Oyesanya · March 2025
 
 ## License
 
